@@ -1,6 +1,6 @@
 ### Hi, I'm Rudi 👋
 
-Smart-home tinkerer from Varna, Bulgaria. I build Home Assistant cards and integrations for my own house and share them here.
+Smart-home enthusiast from Varna, Bulgaria. I build Home Assistant cards and integrations for my own house and share them here.
 
 | Project | What it does |
 |---|---|
